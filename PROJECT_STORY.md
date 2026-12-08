@@ -1,6 +1,6 @@
 **[Explore the complete GhostPost Lounge walkthrough](https://salvation06.github.io/ghostpostlounge/)**
 
-[Reddit app listing](https://developers.reddit.com/apps/ghostpost-lounge) · [Demo subreddit](https://www.reddit.com/r/ghostpost_lounge_dev/) · [Start the game](https://www.reddit.com/r/ghostpost_lounge_dev/comments/1yes8e1/ghostpost_write_a_song_for_captain_crunchbeard/)
+[Reddit app listing](https://developers.reddit.com/apps/ghostpost-lounge) · [Demo subreddit](https://www.reddit.com/r/ghostpost_lounge_dev/) · [Start the game](https://www.reddit.com/r/ghostpost_lounge_dev/comments/1yg1391/ghostpost_week_of_dec_7_13_write_a_song_for/)
 
 ### Watch the 48-second walkthrough
 
@@ -10,15 +10,19 @@
 
 ## Inspiration
 
-Reddit is already full of people who can turn a prompt into a joke, a story, or a surprisingly good verse. GhostPost Lounge gives that creativity a stage: a friendly hip-hop clubhouse where the player becomes the ghostwriter behind a fictional artist's next track.
+PROBLEM:  Reddit is already full of people who can turn an idea into a joke, a story, or a surprisingly good poetry type of verse and it has games that are built for various audiences.  For a new game, we should create something fresh and new where users can participate, visitors can get engaged while playing along, and we can drive daily traffic to the game via a hip-hop writing challenge and Karaoke style verses.
 
-The starting question was simple: **what if writing a Reddit post felt like making a mixtape with friends?** A colorful artist supplies the character, a daily story twist supplies the prompt, and a shared beat turns a blank page into a playful challenge. Players write the words themselves; there are no AI singing voices.
+SOLUTION:  GhostPost Lounge provides that creativity via a virtual hip-hop Karaoke stage: a friendly and family oriented clubhouse where the player becomes the ghostwriter behind a fictional artist's next track.  It’s also an impromptu karaoke lounge: grab the mic, practice your flow over the beat, and bring lyrics from the game’s most popular writers to life. Their bars set the stage—you bring the delivery.
+
+The starting question was simple: **what if writing a Reddit post felt like a hip-hop song made with friends, family, or even a stranger?** A colorful artist supplies the character, a daily story twist supplies the prompt, and a shared beat turns a blank page into a playful challenge with voting for bragging rights as the best ghostwriter this side of Reddit. 
+
+Players write the words themselves; there are no AI singing voices, we leave it to the voters and the audience to determine how the songs sound in their own minds based upon the lyrics, like a ghost writer may provide to an artist, and then turn that into their own karaoke fun.  
 
 ## What it does
 
-GhostPost Lounge is a weekly, family-friendly rap-writing game built inside Reddit with Devvit Web. Write solo or join a crew, turn a fictional artist's story into lyrics, rehearse over the beat, and release the finished song as its own Reddit post. Listeners discover tracks through Charts and use Reddit's normal post votes and comments to respond.
+GhostPost Lounge is a weekly, family-friendly rap-writing game built inside Reddit with Devvit Web. Write solo or join a crew, turn a fictional artist's story into lyrics, rehearse over the beat, and release the finished song as its own Reddit post.  Listeners discover tracks through Charts and use Reddit's normal post votes and comments to respond and can also rap along their favorite ghostwriter's work via the Karaoke mode.
 
-**Try the game:** [Weekly challenge: Captain Crunchbeard and The Lost Snack Map](https://www.reddit.com/r/ghostpost_lounge_dev/comments/1yes8e1/ghostpost_write_a_song_for_captain_crunchbeard/)
+**Try the game:** [This week’s challenge: RoboRhyme 3000 — Learning to Be Human](https://www.reddit.com/r/ghostpost_lounge_dev/comments/1yg1391/ghostpost_week_of_dec_7_13_write_a_song_for/)
 
 **Listen to a complete release:** [Seagull Stole My Snacks — Jamonit](https://www.reddit.com/r/ghostpost_lounge_dev/comments/1yfh96a/seagull_stole_my_snacks_by_jamonit_ghostwritten/)
 
