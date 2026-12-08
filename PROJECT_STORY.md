@@ -1,3 +1,13 @@
+**[Explore the complete GhostPost Lounge walkthrough](https://salvation06.github.io/ghostpostlounge/)**
+
+[Reddit app listing](https://developers.reddit.com/apps/ghostpost-lounge) · [Demo subreddit](https://www.reddit.com/r/ghostpost_lounge_dev/) · [Start the game](https://www.reddit.com/r/ghostpost_lounge_dev/comments/1yes8e1/ghostpost_write_a_song_for_captain_crunchbeard/)
+
+### Watch the 48-second walkthrough
+
+[![GhostPost Lounge: animated gameplay walkthrough](https://raw.githubusercontent.com/salvation06/ghostpostlounge/main/media/ghostpost-lounge-preview.gif)](https://salvation06.github.io/ghostpostlounge/media/ghostpost-lounge-demo.mp4)
+
+[Watch or download the MP4](https://salvation06.github.io/ghostpostlounge/media/ghostpost-lounge-demo.mp4). This short tour follows the artist brief, writing studio, lyric editor, release, karaoke playback, Charts, and Reddit voting.
+
 ## Inspiration
 
 Reddit is already full of people who can turn a prompt into a joke, a story, or a surprisingly good verse. GhostPost Lounge gives that creativity a stage: a friendly hip-hop clubhouse where the player becomes the ghostwriter behind a fictional artist's next track.
@@ -115,3 +125,50 @@ Finally, reliable state and clear feedback are part of the creative experience. 
 Next priorities are richer artist presentation, more storyline variety, clearer long-term recognition for returning writers, and further playtesting of crew formation and release timing. The longer-term roadmap includes expanded Hall of Fame and profile experiences, progression rewards, and stronger moderation tools.
 
 The immediate goal is to keep refining the core promise: **a new story to write about, a beat to write over, and a community ready to listen.**
+
+
+## Sample track and lyrics — Seagull Stole My Snacks
+
+**Written by Jamonit for Captain Crunchbeard** · Dembow · 95 BPM · C minor
+
+[Play the original Reddit song post](https://www.reddit.com/r/ghostpost_lounge_dev/comments/1yfh96a/seagull_stole_my_snacks_by_jamonit_ghostwritten/) · [Play the karaoke MP4](https://salvation06.github.io/ghostpostlounge/media/seagull-stole-my-snacks-karaoke.mp4) · [Download the MP3 backing track](https://salvation06.github.io/ghostpostlounge/media/seagull-stole-my-snacks.mp3) · [Download the lyrics](https://salvation06.github.io/ghostpostlounge/media/seagull-stole-my-snacks-lyrics.txt)
+
+[![Seagull Stole My Snacks: karaoke sample](https://raw.githubusercontent.com/salvation06/ghostpostlounge/main/media/seagull-stole-my-snacks-poster.png)](https://salvation06.github.io/ghostpostlounge/media/seagull-stole-my-snacks-karaoke.mp4)
+
+The sample pairs an instrumental export of the game's beat engine with the song's synchronized lyrics. There are no recorded or AI vocals: practice your own delivery over the beat. The four-bar hook repeats between the two eight-bar verses.
+
+### Lyrics
+
+```text
+SEAGULL STOLE MY SNACKS
+Ghostwritten by Jamonit for Captain Crunchbeard
+
+HOOK
+Seagull stole my snacks, now the whole crew knows
+Map up in the sky, but we follow where it goes
+Wave your pencil high, let the notebook glow
+Captain on the chorus, let the good times flow
+
+VERSE 1
+I woke on the deck with a biscuit and a plan
+Gold crumbs on my coat, got a pencil in my hand
+One cheeky seagull took the map and took a bow
+I yelled, That bird has got my breakfast treasure now
+My parrot said, Relax, let the bassline steer
+We can chase a little trouble with a crew full of cheer
+Drew a route in my notebook, put a star by the bay
+If the snacks sail off, we can rhyme our way
+
+VERSE 2
+Found the bird on a buoy with a cracker crown
+Had my map for a napkin, all the crumbs fell down
+Said, Mate, share a biscuit, we can call it a truce
+He squawked on the snare like a feathery producer
+Back to the lounge with a tale to tell
+Pencils tap the table while the big drums swell
+No gold in my pocket, but the whole crew grins
+When we write together, everybody wins
+
+PLAYBACK ARRANGEMENT
+Intro > HOOK > V1 > HOOK > V2 > HOOK
+```

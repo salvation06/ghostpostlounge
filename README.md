@@ -25,3 +25,13 @@ Open index.html locally or view the GitHub Pages walkthrough. No build step or e
 5. Browse Charts, listen to other writers, and vote on Reddit.
 
 Built with Devvit Web, React, TypeScript, Hono, Devvit Redis, Vite, Tailwind CSS, and the Web Audio API.
+
+
+## Video and sample track
+
+- [48-second MP4 walkthrough](https://salvation06.github.io/ghostpostlounge/media/ghostpost-lounge-demo.mp4)
+- [Full karaoke MP4](https://salvation06.github.io/ghostpostlounge/media/seagull-stole-my-snacks-karaoke.mp4)
+- [Instrumental MP3](https://salvation06.github.io/ghostpostlounge/media/seagull-stole-my-snacks.mp3)
+- [Lyrics TXT](https://salvation06.github.io/ghostpostlounge/media/seagull-stole-my-snacks-lyrics.txt)
+
+The MP3 is an offline export of the app's original beat engine, paired with Jamonit's original lyric arrangement in the karaoke video. It has no recorded or synthesized singing voice. The 48-second tour uses the captured gameplay screenshots.
